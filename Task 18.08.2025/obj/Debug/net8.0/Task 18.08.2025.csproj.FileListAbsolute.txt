@@ -12,3 +12,4 @@ C:\Users\Tagforaz\Desktop\Pb306\Task 18.08.2025\Task 18.08.2025\obj\Debug\net8.0
 C:\Users\Tagforaz\Desktop\Pb306\Task 18.08.2025\Task 18.08.2025\obj\Debug\net8.0\Task 18.08.2025.pdb
 C:\Users\Tagforaz\Desktop\Pb306\Task 18.08.2025\Task 18.08.2025\obj\Debug\net8.0\Task 18.08.2025.genruntimeconfig.cache
 C:\Users\Tagforaz\Desktop\Pb306\Task 18.08.2025\Task 18.08.2025\obj\Debug\net8.0\ref\Task 18.08.2025.dll
+C:\Users\Tagforaz\Desktop\Pb306\Task 18.08.2025\Task 18.08.2025\obj\Debug\net8.0\Task 18.08.2025.sourcelink.json

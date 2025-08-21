@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Task 18.08.2025\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{95EA8C52-273B-4550-9350-FDB37B05F0CB}|Task 18.08.2025\\Task 18.08.2025.csproj|c:\\users\\tagforaz\\desktop\\pb306\\task 18.08.2025\\task 18.08.2025\\listint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{95EA8C52-273B-4550-9350-FDB37B05F0CB}|Task 18.08.2025\\Task 18.08.2025.csproj|solutionrelative:task 18.08.2025\\listint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{95EA8C52-273B-4550-9350-FDB37B05F0CB}|Task 18.08.2025\\Task 18.08.2025.csproj|c:\\users\\tagforaz\\desktop\\pb306\\task 18.08.2025\\task 18.08.2025\\customlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95EA8C52-273B-4550-9350-FDB37B05F0CB}|Task 18.08.2025\\Task 18.08.2025.csproj|solutionrelative:task 18.08.2025\\customlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{95EA8C52-273B-4550-9350-FDB37B05F0CB}|Task 18.08.2025\\Task 18.08.2025.csproj|c:\\users\\tagforaz\\desktop\\pb306\\task 18.08.2025\\task 18.08.2025\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,12 +23,12 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ListInt.cs",
-              "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Task 18.08.2025\\Task 18.08.2025\\ListInt.cs",
-              "RelativeDocumentMoniker": "Task 18.08.2025\\ListInt.cs",
-              "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Task 18.08.2025\\Task 18.08.2025\\ListInt.cs",
-              "RelativeToolTip": "Task 18.08.2025\\ListInt.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Title": "CustomList.cs",
+              "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Task 18.08.2025\\Task 18.08.2025\\CustomList.cs",
+              "RelativeDocumentMoniker": "Task 18.08.2025\\CustomList.cs",
+              "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Task 18.08.2025\\Task 18.08.2025\\CustomList.cs",
+              "RelativeToolTip": "Task 18.08.2025\\CustomList.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAswHIAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-16T19:05:34.567Z",
               "EditorCaption": ""
@@ -41,7 +41,7 @@
               "RelativeDocumentMoniker": "Task 18.08.2025\\Program.cs",
               "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Task 18.08.2025\\Task 18.08.2025\\Program.cs",
               "RelativeToolTip": "Task 18.08.2025\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvyQAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-16T19:01:35.037Z",
               "EditorCaption": ""
